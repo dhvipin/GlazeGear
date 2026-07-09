@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Covers — CoverCraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="top-banner">🇮🇳 <strong>Free shipping</strong> over ₹999 · Cash on Delivery available · 2–7 day dispatch
+    pan-India</div>
+
+  <header class="site-header">
+    <div class="row wrap">
+      <a href="index.html" class="logo"><span class="dot"></span>CoverCraft</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html?brand=apple">iPhone Covers</a>
+        <a href="shop.html?brand=samsung">Samsung Covers</a>
+        <a href="shop.html" class="active">Shop All</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="cart.html" aria-label="Cart">
+          🛍️<span class="cart-count" data-cart-count style="display:none">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:40px;padding-bottom:40px;">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span id="crumb">Shop All</span></div>
+      <h1 style="font-size:clamp(28px,4vw,42px);" id="page-title">Shop All Covers</h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="shop-layout">
+        <aside>
+          <div class="filter-group">
+            <h4>Brand</h4>
+            <label class="filter-chip"><input type="radio" name="brand" value=""> All Brands</label>
+            <label class="filter-chip"><input type="radio" name="brand" value="apple"> Apple (iPhone)</label>
+            <label class="filter-chip"><input type="radio" name="brand" value="samsung"> Samsung (Galaxy)</label>
+          </div>
+          <div class="filter-group">
+            <h4>Model</h4>
+            <div id="model-filters"><label class="filter-chip"><input type="radio" name="category" value=""> All
+                Models</label></div>
+          </div>
+          <div class="filter-group">
+            <h4>Material</h4>
+            <label class="filter-chip"><input type="checkbox" name="material" value=""> All Materials</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Aramid"> Aramid Fiber</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Leather"> Leather</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Silicone"> Silicone</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Clear"> Clear / TPU</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Titanium"> Titanium</label>
+            <label class="filter-chip"><input type="checkbox" name="material" value="Glass"> Tempered Glass</label>
+          </div>
+          <div class="filter-group">
+            <h4>Price</h4>
+            <label class="filter-chip"><input type="radio" name="price" value=""> Any price</label>
+            <label class="filter-chip"><input type="radio" name="price" value="0-999"> Under ₹999</label>
+            <label class="filter-chip"><input type="radio" name="price" value="999-2000"> ₹999 – ₹2,000</label>
+            <label class="filter-chip"><input type="radio" name="price" value="2000-10000"> Above ₹2,000</label>
+          </div>
+          <button class="btn btn-outline btn-sm btn-block" id="clear-filters" type="button">Clear filters</button>
+        </aside>
+
+        <div>
+          <div class="toolbar">
+            <span class="result-count" id="result-count">Loading…</span>
+            <select class="sort-select" id="sort-select">
+              <option value="">Sort: Popularity</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="newest">Newest First</option>
+            </select>
+          </div>
+          <div class="grid" id="product-grid">
+            <div class="skeleton" style="aspect-ratio:3/4.3"></div>
+            <div class="skeleton" style="aspect-ratio:3/4.3"></div>
+            <div class="skeleton" style="aspect-ratio:3/4.3"></div>
+            <div class="skeleton" style="aspect-ratio:3/4.3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>© 2026 CoverCraft. All rights reserved.</span>
+        <a href="index.html" style="color:#c7c8cd;">Back to home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+
+</html>
